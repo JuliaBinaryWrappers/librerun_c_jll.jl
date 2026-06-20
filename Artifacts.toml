@@ -1,0 +1,135 @@
+[[librerun_c]]
+arch = "aarch64"
+git-tree-sha1 = "29385d2805a0d20d82cadb38bcb625ad5dee5aa7"
+os = "macos"
+
+    [[librerun_c.download]]
+    sha256 = "f348464c0b459fc34aba7d6ba7d49894215655e87a103c740f2b7168fc029124"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.aarch64-apple-darwin.tar.gz"
+[[librerun_c]]
+arch = "aarch64"
+git-tree-sha1 = "f7c4d4af7193c3c102bc8c800c4c05dce6f3bc7e"
+libc = "glibc"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "d105bb0c5badc9d0c6d494e7c07de5972599d4f366e9cb319a953426d64c1149"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.aarch64-linux-gnu.tar.gz"
+[[librerun_c]]
+arch = "aarch64"
+git-tree-sha1 = "54b1f80973b16426b778fc791803cb25106fc2b3"
+libc = "musl"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "d2bd6edefb90e55cb7237c70a3de469646b8b4cb8088d5a921af967e6419516d"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.aarch64-linux-musl.tar.gz"
+[[librerun_c]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "6307c6619ab845ab13caea36542e01d6494ebc49"
+libc = "glibc"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "a2910aef3192a4ce183fabee57e78a8a007282988d06c454ae201271e4b8c3a5"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.armv6l-linux-gnueabihf.tar.gz"
+[[librerun_c]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "9199258031e97568fcd4dd9d88ac3ae92205a81f"
+libc = "musl"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "c909b081f556e3921b8620f7502b8a8748800b23d77bb335b12124700060dc36"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.armv6l-linux-musleabihf.tar.gz"
+[[librerun_c]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "805007add69ca67aa6426e49ff60cd28b90ae6fa"
+libc = "glibc"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "22d3fd75e36bc5ed24235b6b2e5097c8e8f72d0465c6cc0a1a59f18bfc40b04e"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.armv7l-linux-gnueabihf.tar.gz"
+[[librerun_c]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "960969e57317fd762f6e215018f1170650b109d9"
+libc = "musl"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "767eace628e5d358c02f6c97ad65458e69f4ea8ad47688c137a11c9c1a410669"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.armv7l-linux-musleabihf.tar.gz"
+[[librerun_c]]
+arch = "i686"
+git-tree-sha1 = "80fb76824252c31893decd3691cd1072ae496861"
+libc = "glibc"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "ab489de4783742a4b38d7559c163e2f9027c5417c50054f5687521bcb2ce0692"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.i686-linux-gnu.tar.gz"
+[[librerun_c]]
+arch = "i686"
+git-tree-sha1 = "2926b72ada5e0090c76ca6909a3554ced2b34e9e"
+libc = "musl"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "8ed8ef621db6dd8c826be3ef81c770e6c92a2018cdc8d4a7aafc8c266084f075"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.i686-linux-musl.tar.gz"
+[[librerun_c]]
+arch = "powerpc64le"
+git-tree-sha1 = "122ede76440b642a712b2dbde325445535dce31e"
+libc = "glibc"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "1717d610a53b228feb7fe98b915c2dcd961d5316672b4dcd715d5c27693f7a79"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.powerpc64le-linux-gnu.tar.gz"
+[[librerun_c]]
+arch = "x86_64"
+git-tree-sha1 = "cecda5b0e1c6b8512f7d57f579158eee70dd9639"
+os = "macos"
+
+    [[librerun_c.download]]
+    sha256 = "9e733e3aecc7e0c088ac0c2f475e7242be65447b122d6856b8e2471ad9b71946"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.x86_64-apple-darwin.tar.gz"
+[[librerun_c]]
+arch = "x86_64"
+git-tree-sha1 = "c71adfccebedb1c4a228e6a06484ceb2ed3e3419"
+libc = "glibc"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "4705d19d72242873a9d797c2209d584e445dfd1b0c8aa2d7701944d3b9c548e6"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.x86_64-linux-gnu.tar.gz"
+[[librerun_c]]
+arch = "x86_64"
+git-tree-sha1 = "3797c3c4545eb37ec44f20ca754b236ecffdbaf0"
+libc = "musl"
+os = "linux"
+
+    [[librerun_c.download]]
+    sha256 = "8d56d6649b4e34f7091aa3f9c7a0b7c6d514d334f9ef74ee013a28bd95a258c7"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.x86_64-linux-musl.tar.gz"
+[[librerun_c]]
+arch = "x86_64"
+git-tree-sha1 = "febd3b71c64cfca17aae253cff77b29ee8e725d1"
+os = "freebsd"
+
+    [[librerun_c.download]]
+    sha256 = "9df3325d3f21f47689f95c86aa061d91ac9be01a052f1e82f8d2f9ac4c72be42"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.x86_64-unknown-freebsd.tar.gz"
+[[librerun_c]]
+arch = "x86_64"
+git-tree-sha1 = "76c129bd807d0ebe50db46397fbe11650c13aa75"
+os = "windows"
+
+    [[librerun_c.download]]
+    sha256 = "b1d8636a0932c52ff25240a08aa798b241e157d563e00efc884303dbcacfa980"
+    url = "https://github.com/JuliaBinaryWrappers/librerun_c_jll.jl/releases/download/librerun_c-v0.33.0+0/librerun_c.v0.33.0.x86_64-w64-mingw32.tar.gz"
